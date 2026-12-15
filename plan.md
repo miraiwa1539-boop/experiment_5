@@ -17,7 +17,7 @@ $$h_\ell \leftarrow h_\ell + \alpha\, v_\ell$$
 - モデル：Qwen3-4B-Instruct-2507 Colab T4?
 - Sol：対の文の生成?
 - Luna：???
-- デモ：$\alpha$の変化で返答がどう変わるのかを見せる?
+- デモ： $\alpha$の変化で返答がどう変わるのかを見せる?
 - GitHub：コード、対の文データ、人格ベクトルを公開
 
 ## 案
