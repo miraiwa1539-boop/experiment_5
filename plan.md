@@ -9,7 +9,7 @@
 
 $$v_\ell = \overline{h_\ell(\text{人格})} - \overline{h_\ell(\text{普通})}$$
 
-3. 生成中にそれを $$\alpha$$ 倍して足す（$\alpha$ = 人格の強さ）
+3. 生成中にそれを $$\alpha$$ 倍して足す（$$\alpha$$ = 人格の強さ）
 
 $$h_\ell \leftarrow h_\ell + \alpha\, v_\ell$$
 
