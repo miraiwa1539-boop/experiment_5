@@ -58,6 +58,4 @@ answers.csvのでの質問への回答
 すこしposになっている気がする
 内容よりも!や顔文字が入っているのが目立つ
 
-triplets.csvには元の文章があって
-
-
+triplets.csvには元の文章があってposでは!が目立ってnegでは
