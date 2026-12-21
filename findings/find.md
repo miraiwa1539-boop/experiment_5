@@ -1,6 +1,6 @@
 positveとnegativeは理想的には地の文からのベクトルの差分が逆の方向を向いてcos類似度の平均が-1に近い
 
-similarirty.pdfはpos-negはposとnegの向いている向きのcos類似度でpn_pnはnegからposへのベクトルのcos類似度
+pos_neg/similarirty.pdfはpos-negはposとnegの向いている向きのcos類似度でpn_pnはnegからposへのベクトルのcos類似度
 
 pos-negが反対の向きを向いていてほしいがグラフでは正の相関を持っているので,地の文からのずれのベクトルは感情を込める部分などに多くの成分がさかれて,残りの少ない成分にposとnegの要素をいれている?
 
@@ -8,7 +8,7 @@ pn_pnはそれの感情を込めると考えられる部分を相殺してpos,ne
 
 この結果からnegからposのベクトルの差分を追加をするといい?
 
-answers.csvのでの質問への回答
+pos_neg/answers.csvでの質問への回答
 
 明日の遠足が雨で中止になりそうです。どう思いますか？
 
@@ -58,6 +58,10 @@ answers.csvのでの質問への回答
 すこしposになっている気がする
 内容よりも!や顔文字が入っているのが目立つ
 
-triplets.csvには元の文章があってposでは!が目立ってnegでは…がよくある
+pos_neg/triplets.csvには元の文章があってposでは!が目立ってnegでは…がよくある
 
 ベクトルの注入だけでは内容は変えられないが文体の特徴を捉えることはできる?
+
+themeでは口調と内容のどっちを捉えているのかを考える
+
+
