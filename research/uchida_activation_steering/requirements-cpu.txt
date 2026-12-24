@@ -1,0 +1,4 @@
+# CPU report and geometry helpers only; GPU model runtime managed separately.
+numpy
+matplotlib
+

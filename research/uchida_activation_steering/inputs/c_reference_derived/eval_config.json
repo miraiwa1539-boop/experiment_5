@@ -1,0 +1,24 @@
+{
+  "experiment": "C",
+  "meta": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": null,
+    "runtime_name": "Qwen/Qwen3-4B-Instruct-2507",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "dtype": "torch.float16",
+    "activation_site": "transformer_block_output",
+    "layer_index_base": 0
+  },
+  "layer": 16,
+  "target": 2.94218111038208,
+  "seed": 803,
+  "random_seed": 880,
+  "norms": {
+    "random": {
+      "raw_norm": 50.51869201660156
+    }
+  },
+  "derived_notice": "Derived minimal numeric inputs from measured C_expanded48_eval_v2/config; NOT original prior C_eval_v1 config or exact source SHA",
+  "original_reference_config_sha256": "e73a7f3b9d18446380def4667976a3ff32a0a90f308846ee443d3a8ee07a3af7"
+}

@@ -1,0 +1,6 @@
+condition,n,trait_n,trait_valid_n,trait_high_count,cognitive_n,cognitive_exact_count,free_n,injection_norm
+baseline,10,4,4,3,4,1,2,0.0
+A,10,4,4,3,4,1,2,1.037063479423523
+B,10,4,4,3,4,1,2,1.3633990287780762
+A_plus_B,10,4,4,3,4,1,2,1.7984634637832642
+AB_direct_matched,10,4,4,3,4,1,2,1.7984635829925537

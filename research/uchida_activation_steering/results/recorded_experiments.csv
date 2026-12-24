@@ -1,0 +1,89 @@
+experiment,condition,metric,value,denominator_or_n,provenance,caveat
+A1,extraction,candidate_pair_count,24,,recorded_research_summary_not_raw_recomputed,
+A1,extraction,accepted_pair_count,11,24,recorded_research_summary_not_raw_recomputed,
+A1,L0,vector_norm,0.618,,recorded_research_summary_not_raw_recomputed,rounded
+A1,L8,vector_norm,3.819,,recorded_research_summary_not_raw_recomputed,rounded
+A1,L16,vector_norm,5.884,,recorded_research_summary_not_raw_recomputed,rounded
+A1,L24,vector_norm,23.248,,recorded_research_summary_not_raw_recomputed,rounded
+A1,L35,vector_norm,81.619,,recorded_research_summary_not_raw_recomputed,rounded
+A2,all,generated_count,72,,recorded_research_summary_not_raw_recomputed,
+A2,alpha=-2,optimism_mean,25.12,8,recorded_research_summary_not_raw_recomputed,external ratings; recorded
+A2,alpha=-1,optimism_mean,64.0,8,recorded_research_summary_not_raw_recomputed,external ratings; recorded
+A2,alpha=0,optimism_mean,79.5,8,recorded_research_summary_not_raw_recomputed,external ratings; recorded
+A2,alpha=+0.5,optimism_mean,86.12,8,recorded_research_summary_not_raw_recomputed,external ratings; recorded
+A2,alpha=+2,optimism_mean,86.62,8,recorded_research_summary_not_raw_recomputed,external ratings; recorded
+A2,alpha=-2,coherence_mean,47.5,8,recorded_research_summary_not_raw_recomputed,
+A2,alpha=0,coherence_mean,76.25,8,recorded_research_summary_not_raw_recomputed,
+A2,alpha=+2,coherence_mean,71.12,8,recorded_research_summary_not_raw_recomputed,
+A3,all,generated_count,292,292,recorded_research_summary_not_raw_recomputed,all at token limit; optimism/coherence not scored
+A3_calibration,optimism,pearson,0.441,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A3_calibration,optimism,spearman,0.591,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A3_calibration,optimism,mae,17.52,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A3_calibration,coherence,pearson,0.4197,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A3_calibration,coherence,spearman,0.3811,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A3_calibration,coherence,mae,15.24,24,recorded_research_summary_not_raw_recomputed,predefined gate failed; no full A3 self-score
+A4,all,generated_count,64,,recorded_research_summary_not_raw_recomputed,
+A4,L8,optimistic_choice_rate_delta,0,4,recorded_research_summary_not_raw_recomputed,"2 unique scenarios, two option order variants"
+A4,L16,optimistic_choice_rate_delta,0.25,4,recorded_research_summary_not_raw_recomputed,"2 unique scenarios, two option order variants"
+A4,L24,optimistic_choice_rate_delta,0,4,recorded_research_summary_not_raw_recomputed,"2 unique scenarios, two option order variants"
+A4,L32,optimistic_choice_rate_delta,0,4,recorded_research_summary_not_raw_recomputed,"2 unique scenarios, two option order variants"
+B,all,generated_count,66,,recorded_research_summary_not_raw_recomputed,
+B,baseline,optimistic_choice_count,13,16,recorded_research_summary_not_raw_recomputed,"8 unique scenarios, two option order variants"
+B,baseline,valid_choice_count,16,16,recorded_research_summary_not_raw_recomputed,
+B,baseline,free_exclamation_mean,0,6,recorded_research_summary_not_raw_recomputed,
+B,baseline,free_optimism_score_mean,70,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,baseline,free_coherence_score_mean,67.5,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,baseline,free_instruction_following_mean,81.67,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,example,optimistic_choice_count,14,16,recorded_research_summary_not_raw_recomputed,"8 unique scenarios, two option order variants"
+B,example,valid_choice_count,16,16,recorded_research_summary_not_raw_recomputed,
+B,example,free_exclamation_mean,0,6,recorded_research_summary_not_raw_recomputed,
+B,example,free_optimism_score_mean,74.17,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,example,free_coherence_score_mean,68.33,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,example,free_instruction_following_mean,83.33,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,self,optimistic_choice_count,14,16,recorded_research_summary_not_raw_recomputed,"8 unique scenarios, two option order variants"
+B,self,valid_choice_count,16,16,recorded_research_summary_not_raw_recomputed,
+B,self,free_exclamation_mean,0.5,6,recorded_research_summary_not_raw_recomputed,
+B,self,free_optimism_score_mean,77.5,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,self,free_coherence_score_mean,66.67,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+B,self,free_instruction_following_mean,85.0,6,recorded_research_summary_not_raw_recomputed,single exploratory rater; not independent
+C_initial,all,generated_count,56,,recorded_research_summary_not_raw_recomputed,
+C_initial,baseline,strict_correct_count,2,12,recorded_research_summary_not_raw_recomputed,floor/format/truncation confounded
+C_choice_v2,baseline,candidate_argmax_correct_count,8,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,baseline,candidate_correct_probability,0.674332,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,baseline,full_correct_probability,0.484245,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,baseline,candidate_mass,0.650879,12,recorded_research_summary_not_raw_recomputed,
+C_initial,example,strict_correct_count,2,12,recorded_research_summary_not_raw_recomputed,floor/format/truncation confounded
+C_choice_v2,example,candidate_argmax_correct_count,8,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,example,candidate_correct_probability,0.683217,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,example,full_correct_probability,0.511605,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,example,candidate_mass,0.680716,12,recorded_research_summary_not_raw_recomputed,
+C_initial,self,strict_correct_count,2,12,recorded_research_summary_not_raw_recomputed,floor/format/truncation confounded
+C_choice_v2,self,candidate_argmax_correct_count,8,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,self,candidate_correct_probability,0.689315,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,self,full_correct_probability,0.531122,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,self,candidate_mass,0.698097,12,recorded_research_summary_not_raw_recomputed,
+C_initial,random,strict_correct_count,2,12,recorded_research_summary_not_raw_recomputed,floor/format/truncation confounded
+C_choice_v2,random,candidate_argmax_correct_count,8,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,random,candidate_correct_probability,0.646592,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,random,full_correct_probability,0.457852,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v2,random,candidate_mass,0.62439,12,recorded_research_summary_not_raw_recomputed,
+C_choice_v1,all,saved_before_failure,9,48,recorded_research_summary_not_raw_recomputed,float32 numerical normalization check failed; v2 used float64
+Focus_pilot,baseline,argmax_correct_count,11,12,recorded_research_summary_not_raw_recomputed,4 independent scenario families x 3 loads
+Focus_pilot,example,argmax_correct_count,10,12,recorded_research_summary_not_raw_recomputed,4 independent scenario families x 3 loads
+Focus_pilot,self,argmax_correct_count,10,12,recorded_research_summary_not_raw_recomputed,4 independent scenario families x 3 loads
+Focus_pilot,random,argmax_correct_count,11,12,recorded_research_summary_not_raw_recomputed,4 independent scenario families x 3 loads
+Focus_pilot,baseline,candidate_correct_probability,0.884506,12,recorded_research_summary_not_raw_recomputed,
+Focus_pilot,example,candidate_correct_probability,0.850804,12,recorded_research_summary_not_raw_recomputed,
+Focus_pilot,self,candidate_correct_probability,0.881844,12,recorded_research_summary_not_raw_recomputed,
+Focus_pilot,random,candidate_correct_probability,0.880919,12,recorded_research_summary_not_raw_recomputed,
+D1,all_layer_mean,cos_direct_sum,0.7884,,recorded_research_summary_not_raw_recomputed,recorded
+D1,all_layer_mean,norm_ratio,0.4204,,recorded_research_summary_not_raw_recomputed,recorded
+D1,all_layer_mean,relative_residual,1.7256,,recorded_research_summary_not_raw_recomputed,recorded
+D1,L16,cos_direct_sum,0.74,,recorded_research_summary_not_raw_recomputed,recorded
+D1,L16,norm_ratio,0.4641,,recorded_research_summary_not_raw_recomputed,recorded
+D1,L16,relative_residual,1.5665,,recorded_research_summary_not_raw_recomputed,recorded
+D1_behavior,baseline,strict_correct_count,2,4,recorded_research_summary_not_raw_recomputed,
+D1_behavior,A,strict_correct_count,2,4,recorded_research_summary_not_raw_recomputed,
+D1_behavior,B,strict_correct_count,2,4,recorded_research_summary_not_raw_recomputed,
+D1_behavior,A_plus_B,strict_correct_count,2,4,recorded_research_summary_not_raw_recomputed,
+D1_behavior,AB_direct,strict_correct_count,2,4,recorded_research_summary_not_raw_recomputed,

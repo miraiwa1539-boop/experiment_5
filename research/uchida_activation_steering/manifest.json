@@ -1,0 +1,190 @@
+{
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 234,
+      "sha256": "eea8d38efeec9b79c8e80071619862d46c6bf85e441d6b6e23dc057b6d3d2b53"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5022,
+      "sha256": "981c2ce23547a683fefe9db1d7881364881d3e8383515ed14037b29405e64f9c"
+    },
+    {
+      "file": "docs/experiments.md",
+      "bytes": 2954,
+      "sha256": "37155a005f330be5b81af8051b676a2ce6bc4ef91787a82711181cefc98e5740"
+    },
+    {
+      "file": "docs/reproduce.md",
+      "bytes": 7391,
+      "sha256": "5d2b3373bb985430fdd1dfb9e1b5a88d84fc243f7953974cb5eb2d7b393d53b2"
+    },
+    {
+      "file": "docs/results.md",
+      "bytes": 3408,
+      "sha256": "0585cd3795c37425386b1dec70a212f03045a27b980065e4c37508a8cff24ea3"
+    },
+    {
+      "file": "docs/validation.md",
+      "bytes": 1876,
+      "sha256": "22aeebcebcbfb3ab6191d424dfa3960aec095d3a19216ea322e45b3c13153202"
+    },
+    {
+      "file": "inputs/c_reference_derived/eval_config.json",
+      "bytes": 741,
+      "sha256": "e59e0a71ffd36da29e36980d4ccf56536c8ab664aacb8521ab13abf41e283baf"
+    },
+    {
+      "file": "notebooks/qwen_contrastive_pilot_public.ipynb",
+      "bytes": 26208,
+      "sha256": "e178e4ec4506fd194c3dd1081ded39f65f71d909a38699bc035f902c3958db64"
+    },
+    {
+      "file": "requirements-cpu.txt",
+      "bytes": 96,
+      "sha256": "0426044657a27f1214e49813062572f7db4b5d663bb2c00e758160bd181cd35d"
+    },
+    {
+      "file": "results/c_expanded_choice_metrics.csv",
+      "bytes": 11525,
+      "sha256": "27ea7d9cfd8aa3a2d047bc184f1bc7abdab5396224b03e5e7fb639c8e85f243b"
+    },
+    {
+      "file": "results/c_expanded_free_metrics.csv",
+      "bytes": 277,
+      "sha256": "bd400e16c320b2f2fe7b909fb753d9370f09e1306fc3764a76234451749f6669"
+    },
+    {
+      "file": "results/c_expanded_paired_differences.csv",
+      "bytes": 58589,
+      "sha256": "e2da7ec11d4762b04ae1604992dc5b62aaa3c954d2a315e9abd4dc42f0dd92fe"
+    },
+    {
+      "file": "results/c_expanded_settings.json",
+      "bytes": 455,
+      "sha256": "97b7e63a1c72061410aa701884849cffe762dd457548e64be97d444ef5770665"
+    },
+    {
+      "file": "results/d2_behavior_metrics.csv",
+      "bytes": 307,
+      "sha256": "789d9bc5f7a8087c9cede854305609b1930353fbf6b9343e17ee14439254d749"
+    },
+    {
+      "file": "results/d2_factorial_layer_metrics.csv",
+      "bytes": 9882,
+      "sha256": "85a07be707debf4c5728f404a369abd2fbf2426311bd262e0f5c8d146b88bf68"
+    },
+    {
+      "file": "results/d2_screen_layer_metrics.csv",
+      "bytes": 20272,
+      "sha256": "91342eadb275c34171fa955ac7390aa0e8cdae5977d17180224b9b970c513482"
+    },
+    {
+      "file": "results/d2_screen_selection.json",
+      "bytes": 218,
+      "sha256": "dae513267a4c1661930d8b10117d19b57d449a2a425e8b0112a960a11c1acdf2"
+    },
+    {
+      "file": "results/exploratory_c_legacy_metrics.csv",
+      "bytes": 13047,
+      "sha256": "bff786eeb90c84f2d397e30d8eed29c193b9456a92d0e90e9d6ffc0db74d078d"
+    },
+    {
+      "file": "results/recorded_experiments.csv",
+      "bytes": 9504,
+      "sha256": "3a9eb5f827d95aba97b2fba48bd9e39162ed4535f1b10b7d4bafe03199ccb3c3"
+    },
+    {
+      "file": "results/source_provenance.json",
+      "bytes": 1861,
+      "sha256": "312d27455c4459c2f8e2f8cde5976d1fb7407d49cd86396ecbbbcd54bc58fef0"
+    },
+    {
+      "file": "scripts/aggregate_release.py",
+      "bytes": 8646,
+      "sha256": "c94cc6febc4bbe81ae4d92dea778b0e319b71c3dcd320ac6719ee5e1b246cc89"
+    },
+    {
+      "file": "scripts/report_abcd.py",
+      "bytes": 15845,
+      "sha256": "074eaaaab01258d0db38a3f7a7f2e59e701df8cc0fd0dedee574c79ed57c75e9"
+    },
+    {
+      "file": "scripts/report_c_d2.py",
+      "bytes": 23646,
+      "sha256": "6f531b44554635e2c30820314741ab5646edfaaa0310a26e79fa9c06eaf402b1"
+    },
+    {
+      "file": "scripts/test_cpu.sh",
+      "bytes": 987,
+      "sha256": "d1128534ad1670006144c2c320da2753a8cd567c55f95e11f362abf5f7fe321e"
+    },
+    {
+      "file": "src/a3_self_judge.py",
+      "bytes": 25147,
+      "sha256": "efce2be2592fa322a65ca71c55e0d9c2328f7899da3df560ab5842c08d549e0c"
+    },
+    {
+      "file": "src/analyze.py",
+      "bytes": 10968,
+      "sha256": "3f7537d2ac67b79cd185548a41ce2e59b020ef618166d319fdd0a1df21d6fe36"
+    },
+    {
+      "file": "src/b_runner.py",
+      "bytes": 18322,
+      "sha256": "12aff7f7e4571b0b17e4c9659824453bf1e967456f7a93855cbf46e6c1dd706e"
+    },
+    {
+      "file": "src/c_choice_probe.py",
+      "bytes": 16053,
+      "sha256": "402d8723e3ea084090acec22efe001faf744e6664469c6f7d8e60e44a80ad18e"
+    },
+    {
+      "file": "src/c_expanded_eval_v2.py",
+      "bytes": 25985,
+      "sha256": "57c42e76c8fc9cc98b2fd2cb312eef9342b0e66deb5de32a40720af75c9beb6a"
+    },
+    {
+      "file": "src/c_expanded_extract_v2.py",
+      "bytes": 15964,
+      "sha256": "25a981475cb2e90de275db1d05ed44140875d2f7ce2ba502023c8ecc272ec3ff"
+    },
+    {
+      "file": "src/c_expanded_prior_external.py",
+      "bytes": 2464,
+      "sha256": "83a18ca3be0516e719b2ad4bc32cf06b34ed6598293f34ed9b155a20e35261f8"
+    },
+    {
+      "file": "src/c_positive_control.py",
+      "bytes": 13621,
+      "sha256": "4d42775c79f2b0edb457f5181bc21f4d32b0eb47a7a47c4e39a6fac4920bd23a"
+    },
+    {
+      "file": "src/cd_runner.py",
+      "bytes": 20383,
+      "sha256": "d652dbb9b5445ff3453a2fed5f97f1d3ee3374e16764f251a65e576cc622c02c"
+    },
+    {
+      "file": "src/focus_pilot.py",
+      "bytes": 18090,
+      "sha256": "fe0bf071034766647762efc3a183698381b967a2446f2fcef729275ac596413e"
+    },
+    {
+      "file": "src/orthogonal_d2.py",
+      "bytes": 22534,
+      "sha256": "27a5280dc762e99a7af9e2e5699780c6241aa32a0545aa3553aa9d258265d24c"
+    },
+    {
+      "file": "src/summarize_b.py",
+      "bytes": 3748,
+      "sha256": "76537633b28a8279e0de3e893e525766b408d71f68220629a4eb88eefa178dad"
+    },
+    {
+      "file": "src/summarize_cd.py",
+      "bytes": 2926,
+      "sha256": "3677242b95e4cc15689e4e6a9f5030b073bf74ce0e142ed146149717bd839c76"
+    }
+  ],
+  "note": "Manifest excludes itself; aggregate-only release with sanitized historical A v1 notebook. It is not the exact A2/A3 v2 source."
+}

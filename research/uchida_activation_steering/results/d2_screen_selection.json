@@ -1,0 +1,16 @@
+{
+  "selected": "EI__I",
+  "thresholds": {
+    "layer16_abs_max": 0.2,
+    "neighbor_median_abs_max": 0.25,
+    "neighbor_abs_max": 0.35
+  },
+  "layer": 16,
+  "neighbors": [
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}

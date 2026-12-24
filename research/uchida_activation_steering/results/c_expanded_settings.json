@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": null,
+  "dtype": "torch.float16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "activation_site": "transformer_block_output",
+  "layer_index_base": 0,
+  "layer": 16,
+  "random_seeds": [
+    880,
+    10887
+  ],
+  "seed": 803,
+  "reference_norm": 2.94218111038208,
+  "multipliers": [
+    1.0,
+    2.0
+  ],
+  "n_extraction_pairs": 32,
+  "n_objective_questions": 48,
+  "bank_seed": 22042
+}

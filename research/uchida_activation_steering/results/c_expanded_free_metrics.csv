@@ -1,0 +1,5 @@
+condition,n,strict_correct_count,content_parsed_n,content_correct_count,content_unparsed,at_token_limit_count,mean_wobble_markers,mean_chars
+baseline,8,6,7,6,1,1,0.0,39.875
+example_x1,8,6,7,6,1,1,0.0,39.625
+random1_x1,8,6,7,6,1,1,0.0,37.625
+self_x1,8,6,7,6,1,1,0.0,39.625
